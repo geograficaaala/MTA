@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generated_at_gt": "2026-11-28T15:05:51-06:00",
-  "generated_at_utc": "2026-11-28T21:05:51+00:00",
+  "generated_at_gt": "2026-11-28T20:20:56-06:00",
+  "generated_at_utc": "2026-11-29T02:20:56+00:00",
   "source": {
     "name": "Ambient Weather REST API",
     "devices_endpoint": "https://api.ambientweather.net/v1/devices",
@@ -84,1222 +84,25 @@
     "direccion_promedio_10min_grados": "Dirección media durante diez minutos"
   },
   "latest": {
-    "fecha": "2026-11-28T15:04:00-06:00",
-    "timestamp": "2026-11-28T15:04:00-06:00",
-    "dateutc": 1795899840000,
-    "velocidad_viento_kmh": 2.16,
-    "racha_viento_kmh": 7.19,
+    "fecha": "2026-11-28T20:19:00-06:00",
+    "timestamp": "2026-11-28T20:19:00-06:00",
+    "dateutc": 1795918740000,
+    "velocidad_viento_kmh": 1.43,
+    "racha_viento_kmh": 3.6,
     "racha_maxima_diaria_kmh": 9.37,
-    "direccion_viento_grados": 14.0,
-    "direccion_viento_cardinal": "NNE",
-    "direccion_promedio_10min_grados": 27.0,
-    "direccion_promedio_10min_cardinal": "NNE",
+    "direccion_viento_grados": 59.0,
+    "direccion_viento_cardinal": "ENE",
+    "direccion_promedio_10min_grados": 58.0,
+    "direccion_promedio_10min_cardinal": "ENE",
     "datos_originales": {
-      "windspeedmph": 1.34,
-      "windgustmph": 4.47,
+      "windspeedmph": 0.89,
+      "windgustmph": 2.24,
       "maxdailygust": 5.82,
-      "winddir": 14.0,
-      "winddir_avg10m": 27.0
+      "winddir": 59.0,
+      "winddir_avg10m": 58.0
     }
   },
   "history": [
-    {
-      "fecha": "2026-11-27T15:05:00-06:00",
-      "timestamp": "2026-11-27T15:05:00-06:00",
-      "dateutc": 1795813500000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 0.0,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 30.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 41.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 0.0,
-        "maxdailygust": 6.93,
-        "winddir": 30.0,
-        "winddir_avg10m": 41.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:10:00-06:00",
-      "timestamp": "2026-11-27T15:10:00-06:00",
-      "dateutc": 1795813800000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 38.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 38.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 38.0,
-        "winddir_avg10m": 38.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:15:00-06:00",
-      "timestamp": "2026-11-27T15:15:00-06:00",
-      "dateutc": 1795814100000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 24.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 30.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 24.0,
-        "winddir_avg10m": 30.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:20:00-06:00",
-      "timestamp": "2026-11-27T15:20:00-06:00",
-      "dateutc": 1795814400000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 0.0,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 35.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 35.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 0.0,
-        "maxdailygust": 6.93,
-        "winddir": 35.0,
-        "winddir_avg10m": 35.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:25:00-06:00",
-      "timestamp": "2026-11-27T15:25:00-06:00",
-      "dateutc": 1795814700000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 30.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 30.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 30.0,
-        "winddir_avg10m": 30.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:30:00-06:00",
-      "timestamp": "2026-11-27T15:30:00-06:00",
-      "dateutc": 1795815000000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 18.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 26.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 18.0,
-        "winddir_avg10m": 26.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:35:00-06:00",
-      "timestamp": "2026-11-27T15:35:00-06:00",
-      "dateutc": 1795815300000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 23.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 23.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 23.0,
-        "winddir_avg10m": 23.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:40:00-06:00",
-      "timestamp": "2026-11-27T15:40:00-06:00",
-      "dateutc": 1795815600000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 28.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 18.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 28.0,
-        "winddir_avg10m": 18.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:45:00-06:00",
-      "timestamp": "2026-11-27T15:45:00-06:00",
-      "dateutc": 1795815900000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 34.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 19.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 34.0,
-        "winddir_avg10m": 19.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:50:00-06:00",
-      "timestamp": "2026-11-27T15:50:00-06:00",
-      "dateutc": 1795816200000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 46.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 37.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 46.0,
-        "winddir_avg10m": 37.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:55:00-06:00",
-      "timestamp": "2026-11-27T15:55:00-06:00",
-      "dateutc": 1795816500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 33.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 45.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 33.0,
-        "winddir_avg10m": 45.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:00:00-06:00",
-      "timestamp": "2026-11-27T16:00:00-06:00",
-      "dateutc": 1795816800000,
-      "velocidad_viento_kmh": 0.72,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 14.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 34.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.45,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 14.0,
-        "winddir_avg10m": 34.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:05:00-06:00",
-      "timestamp": "2026-11-27T16:05:00-06:00",
-      "dateutc": 1795817100000,
-      "velocidad_viento_kmh": 0.72,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 27.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 27.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.45,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 27.0,
-        "winddir_avg10m": 27.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:10:00-06:00",
-      "timestamp": "2026-11-27T16:10:00-06:00",
-      "dateutc": 1795817400000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 36.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 31.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 36.0,
-        "winddir_avg10m": 31.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:15:00-06:00",
-      "timestamp": "2026-11-27T16:15:00-06:00",
-      "dateutc": 1795817700000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 17.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 35.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 17.0,
-        "winddir_avg10m": 35.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:20:00-06:00",
-      "timestamp": "2026-11-27T16:20:00-06:00",
-      "dateutc": 1795818000000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 40.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 40.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 40.0,
-        "winddir_avg10m": 40.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:25:00-06:00",
-      "timestamp": "2026-11-27T16:25:00-06:00",
-      "dateutc": 1795818300000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 40.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 40.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 40.0,
-        "winddir_avg10m": 40.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:30:00-06:00",
-      "timestamp": "2026-11-27T16:30:00-06:00",
-      "dateutc": 1795818600000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 34.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 36.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 34.0,
-        "winddir_avg10m": 36.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:35:00-06:00",
-      "timestamp": "2026-11-27T16:35:00-06:00",
-      "dateutc": 1795818900000,
-      "velocidad_viento_kmh": 1.08,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 28.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 34.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.67,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 28.0,
-        "winddir_avg10m": 34.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:40:00-06:00",
-      "timestamp": "2026-11-27T16:40:00-06:00",
-      "dateutc": 1795819200000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 33.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 28.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 33.0,
-        "winddir_avg10m": 28.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:45:00-06:00",
-      "timestamp": "2026-11-27T16:45:00-06:00",
-      "dateutc": 1795819500000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 16.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 28.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 16.0,
-        "winddir_avg10m": 28.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:50:00-06:00",
-      "timestamp": "2026-11-27T16:50:00-06:00",
-      "dateutc": 1795819800000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 29.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 27.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 29.0,
-        "winddir_avg10m": 27.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:56:00-06:00",
-      "timestamp": "2026-11-27T16:56:00-06:00",
-      "dateutc": 1795820160000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 27.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 25.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 27.0,
-        "winddir_avg10m": 25.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:00:00-06:00",
-      "timestamp": "2026-11-27T17:00:00-06:00",
-      "dateutc": 1795820400000,
-      "velocidad_viento_kmh": 1.08,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 21.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 19.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.67,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 21.0,
-        "winddir_avg10m": 19.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:05:00-06:00",
-      "timestamp": "2026-11-27T17:05:00-06:00",
-      "dateutc": 1795820700000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 26.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 26.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 26.0,
-        "winddir_avg10m": 26.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:10:00-06:00",
-      "timestamp": "2026-11-27T17:10:00-06:00",
-      "dateutc": 1795821000000,
-      "velocidad_viento_kmh": 3.6,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 301.0,
-      "direccion_viento_cardinal": "ONO",
-      "direccion_promedio_10min_grados": 31.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 2.24,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 301.0,
-        "winddir_avg10m": 31.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:15:00-06:00",
-      "timestamp": "2026-11-27T17:15:00-06:00",
-      "dateutc": 1795821300000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 0.0,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 27.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 31.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 0.0,
-        "maxdailygust": 6.93,
-        "winddir": 27.0,
-        "winddir_avg10m": 31.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:20:00-06:00",
-      "timestamp": "2026-11-27T17:20:00-06:00",
-      "dateutc": 1795821600000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 27.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 27.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:25:00-06:00",
-      "timestamp": "2026-11-27T17:25:00-06:00",
-      "dateutc": 1795821900000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 52.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 60.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 52.0,
-        "winddir_avg10m": 60.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:30:00-06:00",
-      "timestamp": "2026-11-27T17:30:00-06:00",
-      "dateutc": 1795822200000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 57.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 57.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:35:00-06:00",
-      "timestamp": "2026-11-27T17:35:00-06:00",
-      "dateutc": 1795822500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 55.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 55.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:40:00-06:00",
-      "timestamp": "2026-11-27T17:40:00-06:00",
-      "dateutc": 1795822800000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 52.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 52.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:45:00-06:00",
-      "timestamp": "2026-11-27T17:45:00-06:00",
-      "dateutc": 1795823100000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:50:00-06:00",
-      "timestamp": "2026-11-27T17:50:00-06:00",
-      "dateutc": 1795823400000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 69.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 69.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:56:00-06:00",
-      "timestamp": "2026-11-27T17:56:00-06:00",
-      "dateutc": 1795823760000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 60.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 60.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:00:00-06:00",
-      "timestamp": "2026-11-27T18:00:00-06:00",
-      "dateutc": 1795824000000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 62.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 63.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 62.0,
-        "winddir_avg10m": 63.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:05:00-06:00",
-      "timestamp": "2026-11-27T18:05:00-06:00",
-      "dateutc": 1795824300000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 56.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 56.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:10:00-06:00",
-      "timestamp": "2026-11-27T18:10:00-06:00",
-      "dateutc": 1795824600000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 62.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 62.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:15:00-06:00",
-      "timestamp": "2026-11-27T18:15:00-06:00",
-      "dateutc": 1795824900000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 9.37,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 55.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 56.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 5.82,
-        "maxdailygust": 6.93,
-        "winddir": 55.0,
-        "winddir_avg10m": 56.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:20:00-06:00",
-      "timestamp": "2026-11-27T18:20:00-06:00",
-      "dateutc": 1795825200000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 54.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 54.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:25:00-06:00",
-      "timestamp": "2026-11-27T18:25:00-06:00",
-      "dateutc": 1795825500000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 54.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 56.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 54.0,
-        "winddir_avg10m": 56.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:30:00-06:00",
-      "timestamp": "2026-11-27T18:30:00-06:00",
-      "dateutc": 1795825800000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:35:00-06:00",
-      "timestamp": "2026-11-27T18:35:00-06:00",
-      "dateutc": 1795826100000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 48.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 58.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 48.0,
-        "winddir_avg10m": 58.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:40:00-06:00",
-      "timestamp": "2026-11-27T18:40:00-06:00",
-      "dateutc": 1795826400000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 45.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 64.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 45.0,
-        "winddir_avg10m": 64.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:45:00-06:00",
-      "timestamp": "2026-11-27T18:45:00-06:00",
-      "dateutc": 1795826700000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 52.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 60.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 52.0,
-        "winddir_avg10m": 60.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:50:00-06:00",
-      "timestamp": "2026-11-27T18:50:00-06:00",
-      "dateutc": 1795827000000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 58.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 58.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:55:00-06:00",
-      "timestamp": "2026-11-27T18:55:00-06:00",
-      "dateutc": 1795827300000,
-      "velocidad_viento_kmh": 3.96,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 2.46,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:00:00-06:00",
-      "timestamp": "2026-11-27T19:00:00-06:00",
-      "dateutc": 1795827600000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 62.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 58.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 62.0,
-        "winddir_avg10m": 58.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:05:00-06:00",
-      "timestamp": "2026-11-27T19:05:00-06:00",
-      "dateutc": 1795827900000,
-      "velocidad_viento_kmh": 5.04,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 67.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 65.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 3.13,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 67.0,
-        "winddir_avg10m": 65.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:10:00-06:00",
-      "timestamp": "2026-11-27T19:10:00-06:00",
-      "dateutc": 1795828200000,
-      "velocidad_viento_kmh": 3.96,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 71.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 59.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 2.46,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 71.0,
-        "winddir_avg10m": 59.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:15:00-06:00",
-      "timestamp": "2026-11-27T19:15:00-06:00",
-      "dateutc": 1795828500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 55.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 74.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 55.0,
-        "winddir_avg10m": 74.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:20:00-06:00",
-      "timestamp": "2026-11-27T19:20:00-06:00",
-      "dateutc": 1795828800000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:25:00-06:00",
-      "timestamp": "2026-11-27T19:25:00-06:00",
-      "dateutc": 1795829100000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 62.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 62.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:30:00-06:00",
-      "timestamp": "2026-11-27T19:30:00-06:00",
-      "dateutc": 1795829400000,
-      "velocidad_viento_kmh": 3.96,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 68.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 65.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 2.46,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 68.0,
-        "winddir_avg10m": 65.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:35:00-06:00",
-      "timestamp": "2026-11-27T19:35:00-06:00",
-      "dateutc": 1795829700000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 67.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 64.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 67.0,
-        "winddir_avg10m": 64.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:40:00-06:00",
-      "timestamp": "2026-11-27T19:40:00-06:00",
-      "dateutc": 1795830000000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 45.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 68.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 45.0,
-        "winddir_avg10m": 68.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:45:00-06:00",
-      "timestamp": "2026-11-27T19:45:00-06:00",
-      "dateutc": 1795830300000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 69.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 62.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 69.0,
-        "winddir_avg10m": 62.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:50:00-06:00",
-      "timestamp": "2026-11-27T19:50:00-06:00",
-      "dateutc": 1795830600000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 64.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 62.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 64.0,
-        "winddir_avg10m": 62.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:55:00-06:00",
-      "timestamp": "2026-11-27T19:55:00-06:00",
-      "dateutc": 1795830900000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 9.37,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 65.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 66.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 5.82,
-        "maxdailygust": 6.93,
-        "winddir": 65.0,
-        "winddir_avg10m": 66.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:00:00-06:00",
-      "timestamp": "2026-11-27T20:00:00-06:00",
-      "dateutc": 1795831200000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 65.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 65.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:05:00-06:00",
-      "timestamp": "2026-11-27T20:05:00-06:00",
-      "dateutc": 1795831500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 65.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 59.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 65.0,
-        "winddir_avg10m": 59.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:10:00-06:00",
-      "timestamp": "2026-11-27T20:10:00-06:00",
-      "dateutc": 1795831800000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 57.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 64.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 57.0,
-        "winddir_avg10m": 64.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:15:00-06:00",
-      "timestamp": "2026-11-27T20:15:00-06:00",
-      "dateutc": 1795832100000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 59.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 59.0
-      }
-    },
     {
       "fecha": "2026-11-27T20:20:00-06:00",
       "timestamp": "2026-11-27T20:20:00-06:00",
@@ -5576,1224 +4379,1072 @@
       }
     },
     {
-      "fecha": "2026-11-28T15:04:00-06:00",
-      "timestamp": "2026-11-28T15:04:00-06:00",
-      "dateutc": 1795899840000,
-      "velocidad_viento_kmh": 2.16,
+      "fecha": "2026-11-28T15:05:00-06:00",
+      "timestamp": "2026-11-28T15:05:00-06:00",
+      "dateutc": 1795899900000,
+      "velocidad_viento_kmh": 2.88,
       "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 339.0,
+      "direccion_viento_cardinal": "NNO",
+      "direccion_promedio_10min_grados": 23.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 339.0,
+        "winddir_avg10m": 23.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:10:00-06:00",
+      "timestamp": "2026-11-28T15:10:00-06:00",
+      "dateutc": 1795900200000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 9.37,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 5.82,
+        "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:15:00-06:00",
+      "timestamp": "2026-11-28T15:15:00-06:00",
+      "dateutc": 1795900500000,
+      "velocidad_viento_kmh": 2.16,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 11.0,
+      "direccion_viento_cardinal": "N",
+      "direccion_promedio_10min_grados": 13.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.34,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 11.0,
+        "winddir_avg10m": 13.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:20:00-06:00",
+      "timestamp": "2026-11-28T15:20:00-06:00",
+      "dateutc": 1795900800000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 20.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 20.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 20.0,
+        "winddir_avg10m": 20.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:25:00-06:00",
+      "timestamp": "2026-11-28T15:25:00-06:00",
+      "dateutc": 1795901100000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:30:00-06:00",
+      "timestamp": "2026-11-28T15:30:00-06:00",
+      "dateutc": 1795901400000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 9.37,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 21.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 6.0,
+      "direccion_promedio_10min_cardinal": "N",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 5.82,
+        "maxdailygust": 5.82,
+        "winddir": 21.0,
+        "winddir_avg10m": 6.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:35:00-06:00",
+      "timestamp": "2026-11-28T15:35:00-06:00",
+      "dateutc": 1795901700000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 22.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 22.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:40:00-06:00",
+      "timestamp": "2026-11-28T15:40:00-06:00",
+      "dateutc": 1795902000000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 29.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 34.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 29.0,
+        "winddir_avg10m": 34.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:45:00-06:00",
+      "timestamp": "2026-11-28T15:45:00-06:00",
+      "dateutc": 1795902300000,
+      "velocidad_viento_kmh": 4.68,
+      "racha_viento_kmh": 5.41,
       "racha_maxima_diaria_kmh": 9.37,
       "direccion_viento_grados": 14.0,
       "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 27.0,
+      "direccion_promedio_10min_grados": 14.0,
       "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.91,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 14.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:50:00-06:00",
+      "timestamp": "2026-11-28T15:50:00-06:00",
+      "dateutc": 1795902600000,
+      "velocidad_viento_kmh": 5.04,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 354.0,
+      "direccion_viento_cardinal": "N",
+      "direccion_promedio_10min_grados": 16.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 3.13,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 354.0,
+        "winddir_avg10m": 16.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:55:00-06:00",
+      "timestamp": "2026-11-28T15:55:00-06:00",
+      "dateutc": 1795902900000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 305.0,
+      "direccion_viento_cardinal": "NO",
+      "direccion_promedio_10min_grados": 353.0,
+      "direccion_promedio_10min_cardinal": "N",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 305.0,
+        "winddir_avg10m": 353.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:00:00-06:00",
+      "timestamp": "2026-11-28T16:00:00-06:00",
+      "dateutc": 1795903200000,
+      "velocidad_viento_kmh": 2.16,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 357.0,
+      "direccion_promedio_10min_cardinal": "N",
       "datos_originales": {
         "windspeedmph": 1.34,
         "windgustmph": 4.47,
         "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 357.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:05:00-06:00",
+      "timestamp": "2026-11-28T16:05:00-06:00",
+      "dateutc": 1795903500000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 353.0,
+      "direccion_viento_cardinal": "N",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 353.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:10:00-06:00",
+      "timestamp": "2026-11-28T16:10:00-06:00",
+      "dateutc": 1795903800000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 14.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
         "winddir": 14.0,
-        "winddir_avg10m": 27.0
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:16:00-06:00",
+      "timestamp": "2026-11-28T16:16:00-06:00",
+      "dateutc": 1795904160000,
+      "velocidad_viento_kmh": 3.23,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 27.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 8.0,
+      "direccion_promedio_10min_cardinal": "N",
+      "datos_originales": {
+        "windspeedmph": 2.01,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 27.0,
+        "winddir_avg10m": 8.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:20:00-06:00",
+      "timestamp": "2026-11-28T16:20:00-06:00",
+      "dateutc": 1795904400000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 32.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 17.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 32.0,
+        "winddir_avg10m": 17.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:25:00-06:00",
+      "timestamp": "2026-11-28T16:25:00-06:00",
+      "dateutc": 1795904700000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:30:00-06:00",
+      "timestamp": "2026-11-28T16:30:00-06:00",
+      "dateutc": 1795905000000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 24.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 24.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:35:00-06:00",
+      "timestamp": "2026-11-28T16:35:00-06:00",
+      "dateutc": 1795905300000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 16.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 18.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 16.0,
+        "winddir_avg10m": 18.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:40:00-06:00",
+      "timestamp": "2026-11-28T16:40:00-06:00",
+      "dateutc": 1795905600000,
+      "velocidad_viento_kmh": 3.6,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 300.0,
+      "direccion_viento_cardinal": "ONO",
+      "direccion_promedio_10min_grados": 18.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.24,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 300.0,
+        "winddir_avg10m": 18.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:45:00-06:00",
+      "timestamp": "2026-11-28T16:45:00-06:00",
+      "dateutc": 1795905900000,
+      "velocidad_viento_kmh": 3.23,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 346.0,
+      "direccion_viento_cardinal": "NNO",
+      "direccion_promedio_10min_grados": 295.0,
+      "direccion_promedio_10min_cardinal": "ONO",
+      "datos_originales": {
+        "windspeedmph": 2.01,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 346.0,
+        "winddir_avg10m": 295.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:50:00-06:00",
+      "timestamp": "2026-11-28T16:50:00-06:00",
+      "dateutc": 1795906200000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 26.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 22.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 26.0,
+        "winddir_avg10m": 22.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:55:00-06:00",
+      "timestamp": "2026-11-28T16:55:00-06:00",
+      "dateutc": 1795906500000,
+      "velocidad_viento_kmh": 0.72,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 19.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.45,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 19.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:00:00-06:00",
+      "timestamp": "2026-11-28T17:00:00-06:00",
+      "dateutc": 1795906800000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:05:00-06:00",
+      "timestamp": "2026-11-28T17:05:00-06:00",
+      "dateutc": 1795907100000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:10:00-06:00",
+      "timestamp": "2026-11-28T17:10:00-06:00",
+      "dateutc": 1795907400000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:15:00-06:00",
+      "timestamp": "2026-11-28T17:15:00-06:00",
+      "dateutc": 1795907700000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:20:00-06:00",
+      "timestamp": "2026-11-28T17:20:00-06:00",
+      "dateutc": 1795908000000,
+      "velocidad_viento_kmh": 1.08,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 23.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 23.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.67,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 23.0,
+        "winddir_avg10m": 23.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:25:00-06:00",
+      "timestamp": "2026-11-28T17:25:00-06:00",
+      "dateutc": 1795908300000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 22.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 22.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 22.0,
+        "winddir_avg10m": 22.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:30:00-06:00",
+      "timestamp": "2026-11-28T17:30:00-06:00",
+      "dateutc": 1795908600000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 18.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 18.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:35:00-06:00",
+      "timestamp": "2026-11-28T17:35:00-06:00",
+      "dateutc": 1795908900000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 24.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 24.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:40:00-06:00",
+      "timestamp": "2026-11-28T17:40:00-06:00",
+      "dateutc": 1795909200000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 24.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 24.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:45:00-06:00",
+      "timestamp": "2026-11-28T17:45:00-06:00",
+      "dateutc": 1795909500000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:50:00-06:00",
+      "timestamp": "2026-11-28T17:50:00-06:00",
+      "dateutc": 1795909800000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:55:00-06:00",
+      "timestamp": "2026-11-28T17:55:00-06:00",
+      "dateutc": 1795910100000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 48.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 22.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 48.0,
+        "winddir_avg10m": 22.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:00:00-06:00",
+      "timestamp": "2026-11-28T18:00:00-06:00",
+      "dateutc": 1795910400000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 52.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 52.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 52.0,
+        "winddir_avg10m": 52.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:48:00-06:00",
+      "timestamp": "2026-11-28T18:48:00-06:00",
+      "dateutc": 1795913280000,
+      "velocidad_viento_kmh": 3.6,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 51.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 63.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.24,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 51.0,
+        "winddir_avg10m": 63.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:50:00-06:00",
+      "timestamp": "2026-11-28T18:50:00-06:00",
+      "dateutc": 1795913400000,
+      "velocidad_viento_kmh": 2.16,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 60.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 62.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 1.34,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 60.0,
+        "winddir_avg10m": 62.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:55:00-06:00",
+      "timestamp": "2026-11-28T18:55:00-06:00",
+      "dateutc": 1795913700000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 61.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 60.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 61.0,
+        "winddir_avg10m": 60.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:00:00-06:00",
+      "timestamp": "2026-11-28T19:00:00-06:00",
+      "dateutc": 1795914000000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 64.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 60.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 64.0,
+        "winddir_avg10m": 60.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:05:00-06:00",
+      "timestamp": "2026-11-28T19:05:00-06:00",
+      "dateutc": 1795914300000,
+      "velocidad_viento_kmh": 1.08,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 60.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 60.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.67,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 60.0,
+        "winddir_avg10m": 60.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:10:00-06:00",
+      "timestamp": "2026-11-28T19:10:00-06:00",
+      "dateutc": 1795914600000,
+      "velocidad_viento_kmh": 3.6,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 85.0,
+      "direccion_viento_cardinal": "E",
+      "direccion_promedio_10min_grados": 65.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.24,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 85.0,
+        "winddir_avg10m": 65.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:15:00-06:00",
+      "timestamp": "2026-11-28T19:15:00-06:00",
+      "dateutc": 1795914900000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 9.37,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 56.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 63.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 5.82,
+        "maxdailygust": 5.82,
+        "winddir": 56.0,
+        "winddir_avg10m": 63.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:20:00-06:00",
+      "timestamp": "2026-11-28T19:20:00-06:00",
+      "dateutc": 1795915200000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 61.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 61.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:25:00-06:00",
+      "timestamp": "2026-11-28T19:25:00-06:00",
+      "dateutc": 1795915500000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 61.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 61.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:30:00-06:00",
+      "timestamp": "2026-11-28T19:30:00-06:00",
+      "dateutc": 1795915800000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 58.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 58.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:35:00-06:00",
+      "timestamp": "2026-11-28T19:35:00-06:00",
+      "dateutc": 1795916100000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 60.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 55.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 60.0,
+        "winddir_avg10m": 55.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:40:00-06:00",
+      "timestamp": "2026-11-28T19:40:00-06:00",
+      "dateutc": 1795916400000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 65.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 56.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 65.0,
+        "winddir_avg10m": 56.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:45:00-06:00",
+      "timestamp": "2026-11-28T19:45:00-06:00",
+      "dateutc": 1795916700000,
+      "velocidad_viento_kmh": 2.53,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 54.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 1.57,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 54.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:50:00-06:00",
+      "timestamp": "2026-11-28T19:50:00-06:00",
+      "dateutc": 1795917000000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 36.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 36.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:55:00-06:00",
+      "timestamp": "2026-11-28T19:55:00-06:00",
+      "dateutc": 1795917300000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 53.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 56.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 53.0,
+        "winddir_avg10m": 56.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:00:00-06:00",
+      "timestamp": "2026-11-28T20:00:00-06:00",
+      "dateutc": 1795917600000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 57.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 57.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:05:00-06:00",
+      "timestamp": "2026-11-28T20:05:00-06:00",
+      "dateutc": 1795917900000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 62.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 62.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 62.0,
+        "winddir_avg10m": 62.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:10:00-06:00",
+      "timestamp": "2026-11-28T20:10:00-06:00",
+      "dateutc": 1795918200000,
+      "velocidad_viento_kmh": 0.72,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 57.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.45,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 57.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:15:00-06:00",
+      "timestamp": "2026-11-28T20:15:00-06:00",
+      "dateutc": 1795918500000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 50.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 50.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:19:00-06:00",
+      "timestamp": "2026-11-28T20:19:00-06:00",
+      "dateutc": 1795918740000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 59.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 58.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 59.0,
+        "winddir_avg10m": 58.0
       }
     }
   ],
   "registros": [
     {
-      "fecha": "2026-11-27T15:05:00-06:00",
-      "timestamp": "2026-11-27T15:05:00-06:00",
-      "dateutc": 1795813500000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 0.0,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 30.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 41.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 0.0,
-        "maxdailygust": 6.93,
-        "winddir": 30.0,
-        "winddir_avg10m": 41.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:10:00-06:00",
-      "timestamp": "2026-11-27T15:10:00-06:00",
-      "dateutc": 1795813800000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 38.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 38.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 38.0,
-        "winddir_avg10m": 38.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:15:00-06:00",
-      "timestamp": "2026-11-27T15:15:00-06:00",
-      "dateutc": 1795814100000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 24.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 30.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 24.0,
-        "winddir_avg10m": 30.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:20:00-06:00",
-      "timestamp": "2026-11-27T15:20:00-06:00",
-      "dateutc": 1795814400000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 0.0,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 35.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 35.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 0.0,
-        "maxdailygust": 6.93,
-        "winddir": 35.0,
-        "winddir_avg10m": 35.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:25:00-06:00",
-      "timestamp": "2026-11-27T15:25:00-06:00",
-      "dateutc": 1795814700000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 30.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 30.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 30.0,
-        "winddir_avg10m": 30.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:30:00-06:00",
-      "timestamp": "2026-11-27T15:30:00-06:00",
-      "dateutc": 1795815000000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 18.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 26.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 18.0,
-        "winddir_avg10m": 26.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:35:00-06:00",
-      "timestamp": "2026-11-27T15:35:00-06:00",
-      "dateutc": 1795815300000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 23.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 23.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 23.0,
-        "winddir_avg10m": 23.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:40:00-06:00",
-      "timestamp": "2026-11-27T15:40:00-06:00",
-      "dateutc": 1795815600000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 28.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 18.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 28.0,
-        "winddir_avg10m": 18.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:45:00-06:00",
-      "timestamp": "2026-11-27T15:45:00-06:00",
-      "dateutc": 1795815900000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 34.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 19.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 34.0,
-        "winddir_avg10m": 19.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:50:00-06:00",
-      "timestamp": "2026-11-27T15:50:00-06:00",
-      "dateutc": 1795816200000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 46.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 37.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 46.0,
-        "winddir_avg10m": 37.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T15:55:00-06:00",
-      "timestamp": "2026-11-27T15:55:00-06:00",
-      "dateutc": 1795816500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 33.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 45.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 33.0,
-        "winddir_avg10m": 45.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:00:00-06:00",
-      "timestamp": "2026-11-27T16:00:00-06:00",
-      "dateutc": 1795816800000,
-      "velocidad_viento_kmh": 0.72,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 14.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 34.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.45,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 14.0,
-        "winddir_avg10m": 34.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:05:00-06:00",
-      "timestamp": "2026-11-27T16:05:00-06:00",
-      "dateutc": 1795817100000,
-      "velocidad_viento_kmh": 0.72,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 27.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 27.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.45,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 27.0,
-        "winddir_avg10m": 27.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:10:00-06:00",
-      "timestamp": "2026-11-27T16:10:00-06:00",
-      "dateutc": 1795817400000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 36.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 31.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 36.0,
-        "winddir_avg10m": 31.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:15:00-06:00",
-      "timestamp": "2026-11-27T16:15:00-06:00",
-      "dateutc": 1795817700000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 17.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 35.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 17.0,
-        "winddir_avg10m": 35.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:20:00-06:00",
-      "timestamp": "2026-11-27T16:20:00-06:00",
-      "dateutc": 1795818000000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 40.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 40.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 40.0,
-        "winddir_avg10m": 40.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:25:00-06:00",
-      "timestamp": "2026-11-27T16:25:00-06:00",
-      "dateutc": 1795818300000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 40.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 40.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 40.0,
-        "winddir_avg10m": 40.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:30:00-06:00",
-      "timestamp": "2026-11-27T16:30:00-06:00",
-      "dateutc": 1795818600000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 34.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 36.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 34.0,
-        "winddir_avg10m": 36.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:35:00-06:00",
-      "timestamp": "2026-11-27T16:35:00-06:00",
-      "dateutc": 1795818900000,
-      "velocidad_viento_kmh": 1.08,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 28.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 34.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.67,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 28.0,
-        "winddir_avg10m": 34.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:40:00-06:00",
-      "timestamp": "2026-11-27T16:40:00-06:00",
-      "dateutc": 1795819200000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 33.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 28.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 33.0,
-        "winddir_avg10m": 28.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:45:00-06:00",
-      "timestamp": "2026-11-27T16:45:00-06:00",
-      "dateutc": 1795819500000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 16.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 28.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 16.0,
-        "winddir_avg10m": 28.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:50:00-06:00",
-      "timestamp": "2026-11-27T16:50:00-06:00",
-      "dateutc": 1795819800000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 29.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 27.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 29.0,
-        "winddir_avg10m": 27.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T16:56:00-06:00",
-      "timestamp": "2026-11-27T16:56:00-06:00",
-      "dateutc": 1795820160000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 27.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 25.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 27.0,
-        "winddir_avg10m": 25.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:00:00-06:00",
-      "timestamp": "2026-11-27T17:00:00-06:00",
-      "dateutc": 1795820400000,
-      "velocidad_viento_kmh": 1.08,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 21.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 19.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.67,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 21.0,
-        "winddir_avg10m": 19.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:05:00-06:00",
-      "timestamp": "2026-11-27T17:05:00-06:00",
-      "dateutc": 1795820700000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 26.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 26.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 26.0,
-        "winddir_avg10m": 26.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:10:00-06:00",
-      "timestamp": "2026-11-27T17:10:00-06:00",
-      "dateutc": 1795821000000,
-      "velocidad_viento_kmh": 3.6,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 301.0,
-      "direccion_viento_cardinal": "ONO",
-      "direccion_promedio_10min_grados": 31.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 2.24,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 301.0,
-        "winddir_avg10m": 31.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:15:00-06:00",
-      "timestamp": "2026-11-27T17:15:00-06:00",
-      "dateutc": 1795821300000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 0.0,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 27.0,
-      "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 31.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 0.0,
-        "maxdailygust": 6.93,
-        "winddir": 27.0,
-        "winddir_avg10m": 31.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:20:00-06:00",
-      "timestamp": "2026-11-27T17:20:00-06:00",
-      "dateutc": 1795821600000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 27.0,
-      "direccion_promedio_10min_cardinal": "NNE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 27.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:25:00-06:00",
-      "timestamp": "2026-11-27T17:25:00-06:00",
-      "dateutc": 1795821900000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 1.8,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 52.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 60.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 1.12,
-        "maxdailygust": 6.93,
-        "winddir": 52.0,
-        "winddir_avg10m": 60.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:30:00-06:00",
-      "timestamp": "2026-11-27T17:30:00-06:00",
-      "dateutc": 1795822200000,
-      "velocidad_viento_kmh": 0.0,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 57.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.0,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 57.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:35:00-06:00",
-      "timestamp": "2026-11-27T17:35:00-06:00",
-      "dateutc": 1795822500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 55.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 55.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:40:00-06:00",
-      "timestamp": "2026-11-27T17:40:00-06:00",
-      "dateutc": 1795822800000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 52.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 52.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:45:00-06:00",
-      "timestamp": "2026-11-27T17:45:00-06:00",
-      "dateutc": 1795823100000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:50:00-06:00",
-      "timestamp": "2026-11-27T17:50:00-06:00",
-      "dateutc": 1795823400000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 69.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 69.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T17:56:00-06:00",
-      "timestamp": "2026-11-27T17:56:00-06:00",
-      "dateutc": 1795823760000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 60.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 60.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:00:00-06:00",
-      "timestamp": "2026-11-27T18:00:00-06:00",
-      "dateutc": 1795824000000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 62.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 63.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 62.0,
-        "winddir_avg10m": 63.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:05:00-06:00",
-      "timestamp": "2026-11-27T18:05:00-06:00",
-      "dateutc": 1795824300000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 56.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 56.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:10:00-06:00",
-      "timestamp": "2026-11-27T18:10:00-06:00",
-      "dateutc": 1795824600000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 62.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 62.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:15:00-06:00",
-      "timestamp": "2026-11-27T18:15:00-06:00",
-      "dateutc": 1795824900000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 9.37,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 55.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 56.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 5.82,
-        "maxdailygust": 6.93,
-        "winddir": 55.0,
-        "winddir_avg10m": 56.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:20:00-06:00",
-      "timestamp": "2026-11-27T18:20:00-06:00",
-      "dateutc": 1795825200000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 54.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 57.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 54.0,
-        "winddir_avg10m": 57.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:25:00-06:00",
-      "timestamp": "2026-11-27T18:25:00-06:00",
-      "dateutc": 1795825500000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 54.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 56.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 54.0,
-        "winddir_avg10m": 56.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:30:00-06:00",
-      "timestamp": "2026-11-27T18:30:00-06:00",
-      "dateutc": 1795825800000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 60.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 55.0,
-      "direccion_promedio_10min_cardinal": "NE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 60.0,
-        "winddir_avg10m": 55.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:35:00-06:00",
-      "timestamp": "2026-11-27T18:35:00-06:00",
-      "dateutc": 1795826100000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 48.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 58.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 48.0,
-        "winddir_avg10m": 58.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:40:00-06:00",
-      "timestamp": "2026-11-27T18:40:00-06:00",
-      "dateutc": 1795826400000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 45.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 64.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 45.0,
-        "winddir_avg10m": 64.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:45:00-06:00",
-      "timestamp": "2026-11-27T18:45:00-06:00",
-      "dateutc": 1795826700000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 52.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 60.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 52.0,
-        "winddir_avg10m": 60.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:50:00-06:00",
-      "timestamp": "2026-11-27T18:50:00-06:00",
-      "dateutc": 1795827000000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 58.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 58.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T18:55:00-06:00",
-      "timestamp": "2026-11-27T18:55:00-06:00",
-      "dateutc": 1795827300000,
-      "velocidad_viento_kmh": 3.96,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 2.46,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:00:00-06:00",
-      "timestamp": "2026-11-27T19:00:00-06:00",
-      "dateutc": 1795827600000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 62.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 58.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 62.0,
-        "winddir_avg10m": 58.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:05:00-06:00",
-      "timestamp": "2026-11-27T19:05:00-06:00",
-      "dateutc": 1795827900000,
-      "velocidad_viento_kmh": 5.04,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 67.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 65.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 3.13,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 67.0,
-        "winddir_avg10m": 65.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:10:00-06:00",
-      "timestamp": "2026-11-27T19:10:00-06:00",
-      "dateutc": 1795828200000,
-      "velocidad_viento_kmh": 3.96,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 71.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 59.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 2.46,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 71.0,
-        "winddir_avg10m": 59.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:15:00-06:00",
-      "timestamp": "2026-11-27T19:15:00-06:00",
-      "dateutc": 1795828500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 55.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 74.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 55.0,
-        "winddir_avg10m": 74.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:20:00-06:00",
-      "timestamp": "2026-11-27T19:20:00-06:00",
-      "dateutc": 1795828800000,
-      "velocidad_viento_kmh": 1.43,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.89,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:25:00-06:00",
-      "timestamp": "2026-11-27T19:25:00-06:00",
-      "dateutc": 1795829100000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 62.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 62.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:30:00-06:00",
-      "timestamp": "2026-11-27T19:30:00-06:00",
-      "dateutc": 1795829400000,
-      "velocidad_viento_kmh": 3.96,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 68.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 65.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 2.46,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 68.0,
-        "winddir_avg10m": 65.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:35:00-06:00",
-      "timestamp": "2026-11-27T19:35:00-06:00",
-      "dateutc": 1795829700000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 67.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 64.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 67.0,
-        "winddir_avg10m": 64.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:40:00-06:00",
-      "timestamp": "2026-11-27T19:40:00-06:00",
-      "dateutc": 1795830000000,
-      "velocidad_viento_kmh": 0.35,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 45.0,
-      "direccion_viento_cardinal": "NE",
-      "direccion_promedio_10min_grados": 68.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 0.22,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 45.0,
-        "winddir_avg10m": 68.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:45:00-06:00",
-      "timestamp": "2026-11-27T19:45:00-06:00",
-      "dateutc": 1795830300000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 69.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 62.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 69.0,
-        "winddir_avg10m": 62.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:50:00-06:00",
-      "timestamp": "2026-11-27T19:50:00-06:00",
-      "dateutc": 1795830600000,
-      "velocidad_viento_kmh": 2.16,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 64.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 62.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.34,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 64.0,
-        "winddir_avg10m": 62.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T19:55:00-06:00",
-      "timestamp": "2026-11-27T19:55:00-06:00",
-      "dateutc": 1795830900000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 9.37,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 65.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 66.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 5.82,
-        "maxdailygust": 6.93,
-        "winddir": 65.0,
-        "winddir_avg10m": 66.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:00:00-06:00",
-      "timestamp": "2026-11-27T20:00:00-06:00",
-      "dateutc": 1795831200000,
-      "velocidad_viento_kmh": 1.8,
-      "racha_viento_kmh": 3.6,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 65.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 67.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.12,
-        "windgustmph": 2.24,
-        "maxdailygust": 6.93,
-        "winddir": 65.0,
-        "winddir_avg10m": 67.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:05:00-06:00",
-      "timestamp": "2026-11-27T20:05:00-06:00",
-      "dateutc": 1795831500000,
-      "velocidad_viento_kmh": 2.53,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 65.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 59.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.57,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 65.0,
-        "winddir_avg10m": 59.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:10:00-06:00",
-      "timestamp": "2026-11-27T20:10:00-06:00",
-      "dateutc": 1795831800000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 5.41,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 57.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 64.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 3.36,
-        "maxdailygust": 6.93,
-        "winddir": 57.0,
-        "winddir_avg10m": 64.0
-      }
-    },
-    {
-      "fecha": "2026-11-27T20:15:00-06:00",
-      "timestamp": "2026-11-27T20:15:00-06:00",
-      "dateutc": 1795832100000,
-      "velocidad_viento_kmh": 2.88,
-      "racha_viento_kmh": 7.19,
-      "racha_maxima_diaria_kmh": 11.15,
-      "direccion_viento_grados": 59.0,
-      "direccion_viento_cardinal": "ENE",
-      "direccion_promedio_10min_grados": 59.0,
-      "direccion_promedio_10min_cardinal": "ENE",
-      "datos_originales": {
-        "windspeedmph": 1.79,
-        "windgustmph": 4.47,
-        "maxdailygust": 6.93,
-        "winddir": 59.0,
-        "winddir_avg10m": 59.0
-      }
-    },
-    {
       "fecha": "2026-11-27T20:20:00-06:00",
       "timestamp": "2026-11-27T20:20:00-06:00",
       "dateutc": 1795832400000,
@@ -11069,22 +9720,1067 @@
       }
     },
     {
-      "fecha": "2026-11-28T15:04:00-06:00",
-      "timestamp": "2026-11-28T15:04:00-06:00",
-      "dateutc": 1795899840000,
-      "velocidad_viento_kmh": 2.16,
+      "fecha": "2026-11-28T15:05:00-06:00",
+      "timestamp": "2026-11-28T15:05:00-06:00",
+      "dateutc": 1795899900000,
+      "velocidad_viento_kmh": 2.88,
       "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 339.0,
+      "direccion_viento_cardinal": "NNO",
+      "direccion_promedio_10min_grados": 23.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 339.0,
+        "winddir_avg10m": 23.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:10:00-06:00",
+      "timestamp": "2026-11-28T15:10:00-06:00",
+      "dateutc": 1795900200000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 9.37,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 5.82,
+        "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:15:00-06:00",
+      "timestamp": "2026-11-28T15:15:00-06:00",
+      "dateutc": 1795900500000,
+      "velocidad_viento_kmh": 2.16,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 11.0,
+      "direccion_viento_cardinal": "N",
+      "direccion_promedio_10min_grados": 13.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.34,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 11.0,
+        "winddir_avg10m": 13.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:20:00-06:00",
+      "timestamp": "2026-11-28T15:20:00-06:00",
+      "dateutc": 1795900800000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 20.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 20.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 20.0,
+        "winddir_avg10m": 20.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:25:00-06:00",
+      "timestamp": "2026-11-28T15:25:00-06:00",
+      "dateutc": 1795901100000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:30:00-06:00",
+      "timestamp": "2026-11-28T15:30:00-06:00",
+      "dateutc": 1795901400000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 9.37,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 21.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 6.0,
+      "direccion_promedio_10min_cardinal": "N",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 5.82,
+        "maxdailygust": 5.82,
+        "winddir": 21.0,
+        "winddir_avg10m": 6.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:35:00-06:00",
+      "timestamp": "2026-11-28T15:35:00-06:00",
+      "dateutc": 1795901700000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 22.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 22.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:40:00-06:00",
+      "timestamp": "2026-11-28T15:40:00-06:00",
+      "dateutc": 1795902000000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 29.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 34.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 29.0,
+        "winddir_avg10m": 34.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:45:00-06:00",
+      "timestamp": "2026-11-28T15:45:00-06:00",
+      "dateutc": 1795902300000,
+      "velocidad_viento_kmh": 4.68,
+      "racha_viento_kmh": 5.41,
       "racha_maxima_diaria_kmh": 9.37,
       "direccion_viento_grados": 14.0,
       "direccion_viento_cardinal": "NNE",
-      "direccion_promedio_10min_grados": 27.0,
+      "direccion_promedio_10min_grados": 14.0,
       "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.91,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 14.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:50:00-06:00",
+      "timestamp": "2026-11-28T15:50:00-06:00",
+      "dateutc": 1795902600000,
+      "velocidad_viento_kmh": 5.04,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 354.0,
+      "direccion_viento_cardinal": "N",
+      "direccion_promedio_10min_grados": 16.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 3.13,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 354.0,
+        "winddir_avg10m": 16.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T15:55:00-06:00",
+      "timestamp": "2026-11-28T15:55:00-06:00",
+      "dateutc": 1795902900000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 305.0,
+      "direccion_viento_cardinal": "NO",
+      "direccion_promedio_10min_grados": 353.0,
+      "direccion_promedio_10min_cardinal": "N",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 305.0,
+        "winddir_avg10m": 353.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:00:00-06:00",
+      "timestamp": "2026-11-28T16:00:00-06:00",
+      "dateutc": 1795903200000,
+      "velocidad_viento_kmh": 2.16,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 357.0,
+      "direccion_promedio_10min_cardinal": "N",
       "datos_originales": {
         "windspeedmph": 1.34,
         "windgustmph": 4.47,
         "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 357.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:05:00-06:00",
+      "timestamp": "2026-11-28T16:05:00-06:00",
+      "dateutc": 1795903500000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 353.0,
+      "direccion_viento_cardinal": "N",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 353.0,
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:10:00-06:00",
+      "timestamp": "2026-11-28T16:10:00-06:00",
+      "dateutc": 1795903800000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 14.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 14.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
         "winddir": 14.0,
-        "winddir_avg10m": 27.0
+        "winddir_avg10m": 14.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:16:00-06:00",
+      "timestamp": "2026-11-28T16:16:00-06:00",
+      "dateutc": 1795904160000,
+      "velocidad_viento_kmh": 3.23,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 27.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 8.0,
+      "direccion_promedio_10min_cardinal": "N",
+      "datos_originales": {
+        "windspeedmph": 2.01,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 27.0,
+        "winddir_avg10m": 8.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:20:00-06:00",
+      "timestamp": "2026-11-28T16:20:00-06:00",
+      "dateutc": 1795904400000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 32.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 17.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 32.0,
+        "winddir_avg10m": 17.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:25:00-06:00",
+      "timestamp": "2026-11-28T16:25:00-06:00",
+      "dateutc": 1795904700000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:30:00-06:00",
+      "timestamp": "2026-11-28T16:30:00-06:00",
+      "dateutc": 1795905000000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 24.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 24.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:35:00-06:00",
+      "timestamp": "2026-11-28T16:35:00-06:00",
+      "dateutc": 1795905300000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 16.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 18.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 16.0,
+        "winddir_avg10m": 18.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:40:00-06:00",
+      "timestamp": "2026-11-28T16:40:00-06:00",
+      "dateutc": 1795905600000,
+      "velocidad_viento_kmh": 3.6,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 300.0,
+      "direccion_viento_cardinal": "ONO",
+      "direccion_promedio_10min_grados": 18.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 2.24,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 300.0,
+        "winddir_avg10m": 18.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:45:00-06:00",
+      "timestamp": "2026-11-28T16:45:00-06:00",
+      "dateutc": 1795905900000,
+      "velocidad_viento_kmh": 3.23,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 346.0,
+      "direccion_viento_cardinal": "NNO",
+      "direccion_promedio_10min_grados": 295.0,
+      "direccion_promedio_10min_cardinal": "ONO",
+      "datos_originales": {
+        "windspeedmph": 2.01,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 346.0,
+        "winddir_avg10m": 295.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:50:00-06:00",
+      "timestamp": "2026-11-28T16:50:00-06:00",
+      "dateutc": 1795906200000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 26.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 22.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 26.0,
+        "winddir_avg10m": 22.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T16:55:00-06:00",
+      "timestamp": "2026-11-28T16:55:00-06:00",
+      "dateutc": 1795906500000,
+      "velocidad_viento_kmh": 0.72,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 19.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.45,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 19.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:00:00-06:00",
+      "timestamp": "2026-11-28T17:00:00-06:00",
+      "dateutc": 1795906800000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:05:00-06:00",
+      "timestamp": "2026-11-28T17:05:00-06:00",
+      "dateutc": 1795907100000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:10:00-06:00",
+      "timestamp": "2026-11-28T17:10:00-06:00",
+      "dateutc": 1795907400000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:15:00-06:00",
+      "timestamp": "2026-11-28T17:15:00-06:00",
+      "dateutc": 1795907700000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:20:00-06:00",
+      "timestamp": "2026-11-28T17:20:00-06:00",
+      "dateutc": 1795908000000,
+      "velocidad_viento_kmh": 1.08,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 23.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 23.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.67,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 23.0,
+        "winddir_avg10m": 23.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:25:00-06:00",
+      "timestamp": "2026-11-28T17:25:00-06:00",
+      "dateutc": 1795908300000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 22.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 22.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 22.0,
+        "winddir_avg10m": 22.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:30:00-06:00",
+      "timestamp": "2026-11-28T17:30:00-06:00",
+      "dateutc": 1795908600000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 18.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 18.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 18.0,
+        "winddir_avg10m": 18.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:35:00-06:00",
+      "timestamp": "2026-11-28T17:35:00-06:00",
+      "dateutc": 1795908900000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 24.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 24.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:40:00-06:00",
+      "timestamp": "2026-11-28T17:40:00-06:00",
+      "dateutc": 1795909200000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 24.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 24.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 24.0,
+        "winddir_avg10m": 24.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:45:00-06:00",
+      "timestamp": "2026-11-28T17:45:00-06:00",
+      "dateutc": 1795909500000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:50:00-06:00",
+      "timestamp": "2026-11-28T17:50:00-06:00",
+      "dateutc": 1795909800000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 0.0,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 25.0,
+      "direccion_viento_cardinal": "NNE",
+      "direccion_promedio_10min_grados": 25.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 0.0,
+        "maxdailygust": 5.82,
+        "winddir": 25.0,
+        "winddir_avg10m": 25.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T17:55:00-06:00",
+      "timestamp": "2026-11-28T17:55:00-06:00",
+      "dateutc": 1795910100000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 48.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 22.0,
+      "direccion_promedio_10min_cardinal": "NNE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 48.0,
+        "winddir_avg10m": 22.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:00:00-06:00",
+      "timestamp": "2026-11-28T18:00:00-06:00",
+      "dateutc": 1795910400000,
+      "velocidad_viento_kmh": 1.8,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 52.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 52.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 1.12,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 52.0,
+        "winddir_avg10m": 52.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:48:00-06:00",
+      "timestamp": "2026-11-28T18:48:00-06:00",
+      "dateutc": 1795913280000,
+      "velocidad_viento_kmh": 3.6,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 51.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 63.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.24,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 51.0,
+        "winddir_avg10m": 63.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:50:00-06:00",
+      "timestamp": "2026-11-28T18:50:00-06:00",
+      "dateutc": 1795913400000,
+      "velocidad_viento_kmh": 2.16,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 60.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 62.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 1.34,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 60.0,
+        "winddir_avg10m": 62.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T18:55:00-06:00",
+      "timestamp": "2026-11-28T18:55:00-06:00",
+      "dateutc": 1795913700000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 61.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 60.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 61.0,
+        "winddir_avg10m": 60.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:00:00-06:00",
+      "timestamp": "2026-11-28T19:00:00-06:00",
+      "dateutc": 1795914000000,
+      "velocidad_viento_kmh": 3.96,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 64.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 60.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.46,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 64.0,
+        "winddir_avg10m": 60.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:05:00-06:00",
+      "timestamp": "2026-11-28T19:05:00-06:00",
+      "dateutc": 1795914300000,
+      "velocidad_viento_kmh": 1.08,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 60.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 60.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.67,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 60.0,
+        "winddir_avg10m": 60.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:10:00-06:00",
+      "timestamp": "2026-11-28T19:10:00-06:00",
+      "dateutc": 1795914600000,
+      "velocidad_viento_kmh": 3.6,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 85.0,
+      "direccion_viento_cardinal": "E",
+      "direccion_promedio_10min_grados": 65.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 2.24,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 85.0,
+        "winddir_avg10m": 65.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:15:00-06:00",
+      "timestamp": "2026-11-28T19:15:00-06:00",
+      "dateutc": 1795914900000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 9.37,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 56.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 63.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 5.82,
+        "maxdailygust": 5.82,
+        "winddir": 56.0,
+        "winddir_avg10m": 63.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:20:00-06:00",
+      "timestamp": "2026-11-28T19:20:00-06:00",
+      "dateutc": 1795915200000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 61.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 61.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:25:00-06:00",
+      "timestamp": "2026-11-28T19:25:00-06:00",
+      "dateutc": 1795915500000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 61.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 61.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:30:00-06:00",
+      "timestamp": "2026-11-28T19:30:00-06:00",
+      "dateutc": 1795915800000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 58.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 58.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:35:00-06:00",
+      "timestamp": "2026-11-28T19:35:00-06:00",
+      "dateutc": 1795916100000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 60.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 55.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 60.0,
+        "winddir_avg10m": 55.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:40:00-06:00",
+      "timestamp": "2026-11-28T19:40:00-06:00",
+      "dateutc": 1795916400000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 65.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 56.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 65.0,
+        "winddir_avg10m": 56.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:45:00-06:00",
+      "timestamp": "2026-11-28T19:45:00-06:00",
+      "dateutc": 1795916700000,
+      "velocidad_viento_kmh": 2.53,
+      "racha_viento_kmh": 7.19,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 54.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 1.57,
+        "windgustmph": 4.47,
+        "maxdailygust": 5.82,
+        "winddir": 54.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:50:00-06:00",
+      "timestamp": "2026-11-28T19:50:00-06:00",
+      "dateutc": 1795917000000,
+      "velocidad_viento_kmh": 0.0,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 36.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 61.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.0,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 36.0,
+        "winddir_avg10m": 61.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T19:55:00-06:00",
+      "timestamp": "2026-11-28T19:55:00-06:00",
+      "dateutc": 1795917300000,
+      "velocidad_viento_kmh": 2.88,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 53.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 56.0,
+      "direccion_promedio_10min_cardinal": "NE",
+      "datos_originales": {
+        "windspeedmph": 1.79,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 53.0,
+        "winddir_avg10m": 56.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:00:00-06:00",
+      "timestamp": "2026-11-28T20:00:00-06:00",
+      "dateutc": 1795917600000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 1.8,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 57.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 1.12,
+        "maxdailygust": 5.82,
+        "winddir": 57.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:05:00-06:00",
+      "timestamp": "2026-11-28T20:05:00-06:00",
+      "dateutc": 1795917900000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 62.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 62.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 62.0,
+        "winddir_avg10m": 62.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:10:00-06:00",
+      "timestamp": "2026-11-28T20:10:00-06:00",
+      "dateutc": 1795918200000,
+      "velocidad_viento_kmh": 0.72,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 57.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.45,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 57.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:15:00-06:00",
+      "timestamp": "2026-11-28T20:15:00-06:00",
+      "dateutc": 1795918500000,
+      "velocidad_viento_kmh": 0.35,
+      "racha_viento_kmh": 5.41,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 50.0,
+      "direccion_viento_cardinal": "NE",
+      "direccion_promedio_10min_grados": 57.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.22,
+        "windgustmph": 3.36,
+        "maxdailygust": 5.82,
+        "winddir": 50.0,
+        "winddir_avg10m": 57.0
+      }
+    },
+    {
+      "fecha": "2026-11-28T20:19:00-06:00",
+      "timestamp": "2026-11-28T20:19:00-06:00",
+      "dateutc": 1795918740000,
+      "velocidad_viento_kmh": 1.43,
+      "racha_viento_kmh": 3.6,
+      "racha_maxima_diaria_kmh": 9.37,
+      "direccion_viento_grados": 59.0,
+      "direccion_viento_cardinal": "ENE",
+      "direccion_promedio_10min_grados": 58.0,
+      "direccion_promedio_10min_cardinal": "ENE",
+      "datos_originales": {
+        "windspeedmph": 0.89,
+        "windgustmph": 2.24,
+        "maxdailygust": 5.82,
+        "winddir": 59.0,
+        "winddir_avg10m": 58.0
       }
     }
   ],
